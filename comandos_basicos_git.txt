@@ -1,7 +1,8 @@
 # COMANDOS BÁSICOS DE GIT
 # Taller – Git & GitHub (flujo individual, sin ramas)
-Nombre: Quitze Guadalupe Carranza Mendez
-Matrícula: 2233071168
+Nombre: Quitze Guadalupe Carranza Mendez dos
+Matrícula: 2233071168 dos
+se modifico de nuevo
 
 ====================================================================
 0) AYUDA RÁPIDA (para cuando te trabes)
