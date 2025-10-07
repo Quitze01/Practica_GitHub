@@ -1,7 +1,7 @@
 # COMANDOS BÁSICOS DE GIT
 # Taller – Git & GitHub (flujo individual, sin ramas)
-Nombre:
-Matrícula:
+Nombre: Quitze Guadalupe Carranza Mendez
+Matrícula: 2233071168
 
 ====================================================================
 0) AYUDA RÁPIDA (para cuando te trabes)
